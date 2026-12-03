@@ -10,7 +10,7 @@ Pod::Spec.new do |s|
     LICENSE
   }
   s.ios.deployment_target = '13.0'
-  s.swift_version = '5.0'
+  s.swift_version = '6.0'
   s.authors      = { 'cxwl' => 'cxwl@cxwlad.com' }
   s.source       = { :http => 'https://maven.cxwlad.com/repository/atfo-sdk-static/Public/SDK/1.4.0.5/ATFOpenAdSDK.zip' }
   s.default_subspecs = 'Core', 'Logger'
