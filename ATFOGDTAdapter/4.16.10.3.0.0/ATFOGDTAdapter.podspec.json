@@ -1,0 +1,42 @@
+{
+  "name": "ATFOGDTAdapter",
+  "module_name": "ATFOGDTAdapter",
+  "version": "4.16.10.3.0.0",
+  "summary": "ATFO 聚合 SDK 的广点通适配器",
+  "homepage": "https://cxwl.com/",
+  "license": {
+    "type": "Copyright",
+    "text": "© 2026 cxwl. All rights reserved."
+  },
+  "authors": {
+    "cxwl": "datu@cxwl.com"
+  },
+  "source": {
+    "http": "https://maven.cxwlad.com/repository/atfo-sdk-static/Public/SDK/4.16.10.3.0.0/ATFOGDTAdapter.zip"
+  },
+  "platforms": {
+    "ios": "15.0"
+  },
+  "swift_versions": "5.0",
+  "requires_arc": true,
+  "dependencies": {
+    "ATFOpenAdSDK": [
+      "~> 3.0"
+    ],
+    "GDTMobSDK": [
+      "4.16.10"
+    ]
+  },
+  "libraries": "bz2",
+  "xcconfig": {
+    "OTHER_LDFLAGS": "-ObjC"
+  },
+  "pod_target_xcconfig": {
+    "CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES": "YES"
+  },
+  "swift_version": "5.0",
+  "vendored_frameworks": "ATFOGDTAdapter.xcframework",
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}
